@@ -33,15 +33,8 @@
     .arrow { display:inline-block; width:1em; height:1em; flex-shrink:0; vertical-align:-.125em; margin-left:12px; font-size:1.25em; }
     .hero { background:var(--navy); color:var(--paper); }
     .hero-content { padding:38px 0 48px; border-bottom:1px solid var(--line); }
-    .program-logos { display:flex; align-items:center; gap:40px; margin-bottom:36px; }
-    .program-logos img { display:block; height:auto; max-width:100%; }
-    .logo-topcoder { width:200px; flex:0 1 200px; min-width:0; }
-    .logo-wipro { width:112px; flex:0 1 112px; min-width:0; filter:brightness(0) invert(1); }
-    .logo-mit { display:block; width:72px; flex:0 0 72px; margin-left:auto; }
-    .logo-mit img { width:100%; filter:brightness(0) invert(1); }
-    .eyebrow { color:var(--teal); margin:0 0 28px; font-size:.875rem; }
-    h1 { margin:0; font-size:clamp(5rem,15.2vw,13.8rem); font-weight:600; line-height:.9; letter-spacing:-.025em; }
-    h1 span { display:block; margin-top:.07em; margin-left:15.3%; }
+    .brand-image { display:block; width:100%; height:auto; }
+    .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
     .hero-details { display:grid; grid-template-columns:1.1fr 1fr; gap:12%; align-items:start; margin-top:52px; }
     .intro { font-size:clamp(1.25rem,2.1vw,1.75rem); line-height:1.25; letter-spacing:-.02em; margin:0; max-width:580px; }
     .context { color:var(--muted); font-size:1rem; line-height:1.5; margin:22px 0 0; max-width:475px; }
@@ -71,7 +64,6 @@
     .footer-name { margin:0; font-size:.875rem; line-height:1.5; }
     .footer-name a { text-decoration:none; }
     .footer-links { font-size:.875rem; }
-    @media (min-width:1540px) { h1 { font-size:14.8rem; } }
     @media (max-width:1050px) {
       .wrap { width:calc(100% - 64px); }
       header .wrap { gap:24px; }
@@ -88,10 +80,6 @@
       .nav-cta { font-size:.875rem; }
       .nav-cta .arrow { margin-left:6px; }
       .hero-content { padding:32px 0 31px; }
-      .program-logos { gap:28px; margin-bottom:32px; }
-      .logo-mit { width:60px; flex-basis:60px; margin-right:9px; }
-      h1 { font-size:clamp(3.125rem,15vw,6.8rem); letter-spacing:-.025em; line-height:.95; }
-      h1 span { margin-left:10%; margin-top:.08em; }
       .hero-details { grid-template-columns:1fr; gap:32px; margin-top:34px; }
       .intro { font-size:1.375rem; line-height:1.3; }
       .context { margin-top:16px; }
@@ -128,13 +116,8 @@
   <main id="main">
     <section class="hero" aria-labelledby="title">
       <div class="wrap hero-content">
-        <div class="program-logos">
-          <img class="logo-topcoder" src="logos/topcoder.svg" alt="Topcoder, a Wipro company" width="200" height="48">
-          <img class="logo-wipro" src="logos/wipro.svg" alt="Wipro" width="393" height="158">
-          <a class="logo-mit" href="https://www.mit.edu/" aria-label="MIT home"><img src="logos/mit.svg" alt="MIT" width="63" height="33"></a>
-        </div>
-        <p class="eyebrow">MIT hackathon and challenge series</p>
-        <h1 id="title">Commerce<span>for Agents</span></h1>
+        <h1 id="title" class="visually-hidden">Commerce for Agents Innovation Series</h1>
+        <img class="brand-image" src="branding.png" width="1528" height="800" alt="MIT Commerce for Agents Innovation Series. Hosted by Topcoder, a Wipro company. Powered by Wipro Intelligence: proof over promise.">
         <div class="hero-details">
         <div>
         <p class="intro">Exploring the infrastructure for AI agents to discover trading partners, negotiate, and complete verifiable transactions.</p>

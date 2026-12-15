@@ -33,6 +33,9 @@
     .arrow { display:inline-block; width:1em; height:1em; flex-shrink:0; vertical-align:-.125em; margin-left:12px; font-size:1.25em; }
     .hero { background:transparent; color:var(--paper); }
     .hero-content { padding:38px 0 48px; border-bottom:1px solid var(--line); }
+    .brand-art { position:relative; }
+    .brand-mark { position:absolute; left:7.4%; top:10%; width:12%; height:10.5%; background:#030a0e; }
+    .brand-mark img { display:block; width:100%; height:100%; object-fit:contain; object-position:left center; }
     .brand-image { display:block; width:100%; height:auto; -webkit-mask-image:linear-gradient(to right, #000 94%, transparent 100%); mask-image:linear-gradient(to right, #000 94%, transparent 100%); }
     .visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
     .hero-details { display:grid; grid-template-columns:1.1fr 1fr; gap:12%; align-items:start; margin-top:52px; }
@@ -117,7 +120,7 @@
     <section class="hero" aria-labelledby="title">
       <div class="wrap hero-content">
         <h1 id="title" class="visually-hidden">Commerce for Agents Innovation Series</h1>
-        <img class="brand-image" src="branding.png" width="1528" height="800" alt="MIT Commerce for Agents Innovation Series. Hosted by Topcoder, a Wipro company. Powered by Wipro Intelligence: proof over promise.">
+        <div class="brand-art"><img class="brand-image" src="branding.png" width="1528" height="800" alt="Commerce for Agents Innovation Series. Hosted by Topcoder, a Wipro company. Powered by Wipro Intelligence: proof over promise."><span class="brand-mark"><img src="logos/media-lab.svg" alt="MIT Media Lab"></span></div>
         <div class="hero-details">
         <div>
         <p class="intro">Exploring the infrastructure for AI agents to discover trading partners, negotiate, and complete verifiable transactions.</p>
